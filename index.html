@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mustaqil Ish Generatori</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-row">
+    <div>
+      <h1>📘 Mustaqil Ish Generatori</h1>
+      <p>Fan va mavzuni tanlang — tayyor rasmiy hujjat shaklida mustaqil ish oling</p>
+    </div>
+    <button type="button" id="themeToggle" class="btn btn-theme">🌙 Dark</button>
+  </div>
+</header>
+
+<main class="container layout">
+
+  <!-- CHAP TOMON: BOSHQARUV PANELI -->
+  <section class="panel form-panel">
+    <h2>Ma'lumotlarni kiriting</h2>
+
+    <form id="workForm">
+      <label>F.I.Sh (o'quvchi)
+        <input type="text" id="studentName" placeholder="Masalan: Aliyev Ali" required>
+      </label>
+
+      <label>Maktab
+        <input type="text" id="schoolName" placeholder="Masalan: 25-maktab">
+      </label>
+
+      <label>Sinf
+        <input type="text" id="studentClass" placeholder="Masalan: 7-A">
+      </label>
+
+      <label>O'qituvchi
+        <input type="text" id="teacherName" placeholder="Masalan: Karimova M.">
+      </label>
+
+      <label>Fan
+        <select id="subject" required>
+          <option value="">— Fanni tanlang —</option>
+        </select>
+      </label>
+
+      <label>Mavzu
+        <input type="text" id="topic" placeholder="Masalan: Suv aylanishi" required>
+      </label>
+
+      <div class="btn-row">
+        <button type="submit" class="btn btn-primary">✨ Ishni yaratish</button>
+        <button type="button" id="regenBtn" class="btn btn-secondary" disabled>🔄 Qayta yaratish</button>
+      </div>
+    </form>
+
+    <div class="btn-row">
+      <button type="button" id="downloadBtn" class="btn btn-download" disabled>📄 PDF</button>
+      <button type="button" id="downloadWordBtn" class="btn btn-word" disabled>📝 Word</button>
+    </div>
+  </section>
+
+  <!-- O'NG TOMON: HUJJAT KO'RINISHI -->
+  <section class="panel preview-panel">
+    <div id="document" class="document">
+      <div class="doc-placeholder">
+        <p>Chap tomondagi shaklni to'ldiring va "Ishni yaratish" tugmasini bosing —<br>
+        mustaqil ish shu yerda rasmiy hujjat ko'rinishida paydo bo'ladi.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Mustaqil Ish Generatori — shablon asosida ishlaydi, GitHub Pages uchun mo'ljallangan</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+<script src="data.js"></script>
+<script src="App.js"></script>
+</body>
+</html>
